@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+  <title id="title">Web Development Practical Record</title>
+  <desc id="desc">An ivory and burgundy book cover for Ranjan Kumar, with a line drawing of an open book and globe.</desc>
+  <rect width="1200" height="310" fill="#f7efe2"/>
+  <rect width="18" height="310" fill="#57343a"/>
+  <rect x="18" width="4" height="310" fill="#b68a60"/>
+  <rect x="39" y="19" width="1141" height="272" fill="none" stroke="#c9b5a0" stroke-width="1"/>
+  <path d="M68 54 H112 M68 254 H1128" stroke="#b68a60" stroke-width="1.5"/>
+  <text x="68" y="91" fill="#80513d" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">SEMESTER 01</text>
+  <text x="65" y="155" fill="#57343a" font-family="Georgia, 'Times New Roman', serif" font-size="56">Web Development</text>
+  <text x="67" y="208" fill="#57343a" font-family="Georgia, 'Times New Roman', serif" font-size="36">Practical Record</text>
+  <text x="68" y="279" fill="#674b43" font-family="Arial, sans-serif" font-size="15">Ranjan Kumar · B.Tech CSE (AI &amp; ML)</text>
+  <g transform="translate(815 37)" fill="none" stroke="#80513d" stroke-width="1.6" stroke-linejoin="round">
+    <circle cx="155" cy="82" r="55"/>
+    <ellipse cx="155" cy="82" rx="25" ry="55"/>
+    <path d="M101 82 H209 M110 52 Q155 68 200 52 M110 112 Q155 96 200 112"/>
+    <path d="M35 142 Q95 124 155 155 Q215 124 275 142 L275 194 Q215 178 155 207 Q95 178 35 194 Z" fill="#f7efe2"/>
+    <path d="M155 155 V207 M44 150 Q101 137 146 160 M44 161 Q101 148 146 171 M44 172 Q101 159 146 182 M164 160 Q209 137 266 150 M164 171 Q209 148 266 161 M164 182 Q209 159 266 172"/>
+    <path d="M29 150 V200 Q92 183 155 215 Q218 183 281 200 V150"/>
+  </g>
+</svg>
