@@ -85,4 +85,4 @@ HTML5 · CSS3 · JavaScript · JSON · VS Code
 ---
 
 **Ranjan Kumar**  
-B.Tech CSE (AI & ML) · Semester 01
+B.Tech CSE (AI & ML) 
