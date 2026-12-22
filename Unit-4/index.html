@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="calculator">
+    <header>
+      <p class="label">JavaScript Practical</p>
+      <h1>Simple Calculator</h1>
+      <p>Enter two numbers and choose an operation.</p>
+    </header>
+
+    <div class="workspace">
+      <section class="controls">
+        <div class="numbers">
+          <div>
+            <label for="first">First number</label>
+            <input type="number" id="first" value="18" step="any">
+          </div>
+          <div>
+            <label for="second">Second number</label>
+            <input type="number" id="second" value="3" step="any">
+          </div>
+        </div>
+        <h2>Choose an operation</h2>
+        <div class="operations">
+          <button type="button" data-operation="add">+ Add</button>
+          <button type="button" data-operation="subtract">− Subtract</button>
+          <button type="button" data-operation="multiply">× Multiply</button>
+          <button type="button" data-operation="divide">÷ Divide</button>
+        </div>
+      </section>
+
+      <section class="result" aria-live="polite">
+        <h2>Result</h2>
+        <p id="calculation">18 ÷ 3</p>
+        <output id="answer">6</output>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
