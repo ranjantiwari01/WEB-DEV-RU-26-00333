@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ranjan Kumar | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="portfolio">
+    <aside class="sidebar">
+      <div class="profile">
+        <img src="profile.jpeg" alt="Portrait of Ranjan Kumar">
+        <h2>Ranjan Kumar</h2>
+        <p>B.Tech CSE · AI &amp; ML</p>
+      </div>
+      <nav aria-label="Portfolio navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About me</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="sidebar-note">Student portfolio<br>Semester 01</p>
+    </aside>
+
+    <main>
+      <section id="home" class="home">
+        <p class="eyebrow">B.Tech Computer Science · Semester 01</p>
+        <h1 id="student-name">Ranjan Kumar</h1>
+        <p class="subtitle">Code, books and world affairs.</p>
+        <p id="student-intro">I'm a first-year CSE student exploring Python and web development. I enjoy reading about history and geopolitics in my spare time.</p>
+        <a class="jump-link" href="#projects">View my practicals ↓</a>
+      </section>
+
+      <section id="about" class="page-section">
+        <p class="eyebrow">01 / About</p>
+        <h2>About me</h2>
+        <p>I like learning how ideas connect, whether I'm working through a programming exercise or reading about events that shaped the world.</p>
+        <p class="interests"><strong>Interests</strong> · Reading, history, geopolitics</p>
+      </section>
+
+      <div class="details">
+        <section id="education" class="page-section">
+          <p class="eyebrow">02 / Education</p>
+          <h2>Education</h2>
+          <h3>B.Tech CSE (AI &amp; ML)</h3>
+          <p>Rungta International Skills University</p>
+          <p class="muted">First semester</p>
+        </section>
+        <section id="skills" class="page-section">
+          <p class="eyebrow">03 / Skills</p>
+          <h2>Skills</h2>
+          <ul class="skill-list" id="skill-list">
+            <li>Python</li><li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+        </section>
+      </div>
+
+      <section id="projects" class="page-section">
+        <p class="eyebrow">04 / Projects</p>
+        <h2>Semester practicals</h2>
+        <div class="project">
+          <span class="number">01</span>
+          <div>
+            <h3>Student Registration Form</h3>
+            <p>An HTML form with student details, course selection and a sample student table.</p>
+            <button class="notes-button" type="button" aria-expanded="false" aria-controls="note-1">Show notes</button>
+            <p class="note" id="note-1" hidden>Practised form labels, radio buttons, dropdowns and required fields.</p>
+          </div>
+        </div>
+        <div class="project">
+          <span class="number">02</span>
+          <div>
+            <h3>College Webpage</h3>
+            <p>A college introduction page with navigation and three course boxes.</p>
+            <button class="notes-button" type="button" aria-expanded="false" aria-controls="note-2">Show notes</button>
+            <p class="note" id="note-2" hidden>Used a separate CSS file for colours, spacing and navigation hover effects.</p>
+          </div>
+        </div>
+        <div class="project">
+          <span class="number">03</span>
+          <div>
+            <h3>Simple Calculator</h3>
+            <p>A JavaScript calculator for addition, subtraction, multiplication and division.</p>
+            <button class="notes-button" type="button" aria-expanded="false" aria-controls="note-3">Show notes</button>
+            <p class="note" id="note-3" hidden>Used button events to calculate results and handle division by zero.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="page-section contact">
+        <p class="eyebrow">05 / Contact</p>
+        <h2>Find me online</h2>
+        <div class="contact-links">
+          <a href="https://github.com/ranjankumartiwari">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/ranjantiwari01/">LinkedIn ↗</a>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
